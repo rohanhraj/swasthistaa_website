@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Playfair_Display, Cormorant_Garamond, Montserrat } from "next/font/google";
 import "./globals.css";
+import Navigation from "@/components/Navigation";
 
 const playfair = Playfair_Display({
   subsets: ["latin"],
@@ -43,17 +44,8 @@ export default function RootLayout({
   return (
     <html lang="en" className={`${playfair.variable} ${cormorant.variable} ${montserrat.variable}`}>
       <body className="antialiased font-serif bg-parchment text-charcoal flex flex-col min-h-screen">
-        {/* Navigation placeholder */}
-        <nav className="w-full h-24 border-b border-forest/10 flex items-center justify-between px-8 md:px-16 container mx-auto">
-          <div className="font-display font-bold text-2xl text-forest tracking-wider uppercase">Swasthistaa</div>
-          <div className="hidden md:flex gap-8 font-sans text-sm tracking-widest uppercase">
-            <a href="/" className="hover:text-forest transition-colors">Home</a>
-            <a href="/about" className="hover:text-forest transition-colors">Philosophy</a>
-            <a href="/services" className="hover:text-forest transition-colors">Nourishment</a>
-            <a href="/journal" className="hover:text-forest transition-colors">Journal</a>
-            <a href="/contact" className="hover:text-forest transition-colors">Consult</a>
-          </div>
-        </nav>
+        {/* Intelligent Responsive Navigation */}
+        <Navigation />
         
         <main className="flex-1">
           {children}
