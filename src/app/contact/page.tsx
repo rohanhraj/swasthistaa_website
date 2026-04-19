@@ -10,7 +10,7 @@ const fadeIn: Variants = {
 
 export default function Contact() {
   return (
-    <div className="flex flex-col w-full pb-32 bg-parchment text-forest relative">
+    <div className="flex flex-col w-full pb-16 md:pb-32 bg-parchment text-forest relative">
       
       {/* Floating WhatsApp CTA */}
       <a 
@@ -23,7 +23,7 @@ export default function Contact() {
       </a>
 
       {/* Hero section */}
-      <section className="pt-32 pb-24 px-6 md:px-16 container mx-auto">
+      <section className="pt-24 md:pt-32 pb-16 md:pb-24 px-6 md:px-16 container mx-auto">
         <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
           <motion.div 
             initial="hidden"
@@ -37,10 +37,10 @@ export default function Contact() {
             <motion.div variants={fadeIn} className="text-forest font-sans tracking-[0.2em] text-sm uppercase mb-6">
               Consultation Inquiry
             </motion.div>
-            <motion.h1 variants={fadeIn} className="font-display font-bold text-5xl md:text-7xl leading-tight text-forest">
+            <motion.h1 variants={fadeIn} className="font-display font-bold text-4xl sm:text-5xl md:text-7xl leading-tight text-forest">
               Begin the <br/>restoration.
             </motion.h1>
-            <motion.p variants={fadeIn} className="font-serif text-xl md:text-2xl mt-8 opacity-80 text-charcoal">
+            <motion.p variants={fadeIn} className="font-serif text-lg md:text-xl mt-8 opacity-80 text-charcoal">
               We accept a limited number of clients per quarter to ensure clinical precision and profound attention.
             </motion.p>
           </motion.div>
@@ -71,7 +71,7 @@ export default function Contact() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 1 }}
-            className="w-full bg-white p-10 md:p-16 shadow-sm border border-forest/5"
+            className="w-full bg-white p-6 sm:p-10 md:p-16 shadow-sm border border-forest/5"
           >
             <form className="flex flex-col space-y-8" action="/api/contact">
               <div className="flex flex-col space-y-2">

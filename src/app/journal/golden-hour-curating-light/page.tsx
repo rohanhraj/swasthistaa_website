@@ -36,7 +36,7 @@ export default function BlogPost() {
             <span className="w-1 h-1 rounded-full bg-forest"></span>
             <span>February 2026</span>
           </motion.div>
-          <motion.h1 variants={fadeIn} className="font-display font-bold text-4xl md:text-6xl lg:text-7xl leading-tight mb-8">
+          <motion.h1 variants={fadeIn} className="font-display font-bold text-3xl md:text-5xl lg:text-7xl leading-tight mb-6 md:mb-8">
             Golden Hour: Curating Light
           </motion.h1>
           <motion.p variants={fadeIn} className="font-serif text-xl text-charcoal/70 leading-relaxed max-w-2xl mx-auto">
@@ -48,8 +48,7 @@ export default function BlogPost() {
       {/* Featured Parallax Image */}
       <section ref={containerRef} className="px-6 md:px-16 container mx-auto mb-20">
         <motion.div 
-          initial={{ opacity: 0, scale: 0.95 }} animate={{ opacity: 1, scale: 1 }} transition={{ duration: 1.5 }}
-          className="relative w-full aspect-[21/9] overflow-hidden"
+          className="relative w-full aspect-square md:aspect-[21/9] overflow-hidden"
         >
           <motion.div style={{ y: yImage }} className="absolute inset-0 w-full h-[120%] -top-[10%]">
             <Image 
@@ -74,7 +73,7 @@ export default function BlogPost() {
             When we discuss nutrition, we almost exclusively talk about what goes onto the plate. We calculate carbohydrates, proteins, and fats. Yet, we ignore the most fundamental biological rhythm programming how our bodies utilize those nutrients: the circadian clock. 
           </p>
 
-          <h2 className="font-display text-4xl text-forest mt-16 mb-8">The Master Clock</h2>
+          <h2 className="font-display text-3xl md:text-4xl text-forest mt-12 md:mt-16 mb-6 md:mb-8">The Master Clock</h2>
           <p>
             Deep within the hypothalamus lies the suprachiasmatic nucleus (SCN). This is the brain's master clock. It is directly wired to the optic nerve. When blue light—like the light emitted by the midday sun—enters the eye, the SCN signals the body that it is time for action. Cortisol rises, metabolism accelerates, and insulin sensitivity peaks.
           </p>

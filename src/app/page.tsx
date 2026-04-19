@@ -64,7 +64,7 @@ export default function Home() {
           <motion.div variants={fadeIn} className="text-gold font-sans tracking-[0.2em] text-sm md:text-base uppercase mb-8">
             The Intersection of Wisdom & Precision
           </motion.div>
-          <motion.h1 variants={fadeIn} className="font-display font-bold text-5xl md:text-7xl lg:text-8xl text-parchment leading-tight max-w-5xl">
+          <motion.h1 variants={fadeIn} className="font-display font-bold text-4xl sm:text-5xl md:text-7xl lg:text-8xl text-parchment leading-tight max-w-5xl">
             Science of nourishment.<br/>Art of wellness.
           </motion.h1>
           <motion.div variants={fadeIn} className="mt-16 group">
@@ -85,10 +85,10 @@ export default function Home() {
           variants={staggerContainer}
           className="max-w-4xl mx-auto text-center"
         >
-          <motion.h2 variants={fadeIn} className="font-display text-4xl md:text-5xl lg:text-6xl mb-12">
+          <motion.h2 variants={fadeIn} className="font-display text-3xl sm:text-4xl md:text-5xl lg:text-6xl mb-8 md:mb-12">
             Not a diet programme.<br/>A complete philosophy.
           </motion.h2>
-          <motion.p variants={fadeIn} className="font-serif text-xl md:text-3xl leading-relaxed opacity-90 mx-auto text-charcoal">
+          <motion.p variants={fadeIn} className="font-serif text-lg sm:text-xl md:text-3xl leading-relaxed opacity-90 mx-auto text-charcoal">
             Swasthistaa occupies the rarest intersection in global wellness — where 5,000 years of 
             Ayurvedic intelligence meets the precision of modern clinical science. We treat every client 
             as a singular ecosystem, designed to restore the body's oldest intelligence.
@@ -114,11 +114,11 @@ export default function Home() {
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true, margin: "-100px" }}
             transition={{ duration: 1.2 }}
-            className="max-w-2xl bg-parchment p-12 md:p-16 shadow-2xl"
+            className="max-w-2xl bg-parchment p-8 sm:p-12 md:p-16 shadow-2xl"
           >
-            <div className="text-gold font-sans tracking-[0.2em] text-xs uppercase mb-6">Nutritional Insight</div>
-            <h3 className="font-display text-3xl md:text-5xl text-forest mb-6 leading-tight">The Myth of the Master Count.</h3>
-            <p className="font-serif text-lg text-charcoal leading-relaxed mb-8">
+            <div className="text-gold font-sans tracking-[0.2em] text-xs uppercase mb-4 md:mb-6">Nutritional Insight</div>
+            <h3 className="font-display text-3xl md:text-5xl text-forest mb-4 md:mb-6 leading-tight">The Myth of the Master Count.</h3>
+            <p className="font-serif text-base md:text-lg text-charcoal leading-relaxed mb-8">
               The modern obsession with calories is profoundly flawed. A calorie of fermented food interacts with your microbiome and cellular receptors entirely differently than a calorie of processed sugar. At Swasthistaa, we do not restrict points. We provide the precise, highest-quality information your specific dosha and cellular makeup need to begin healing themselves.
             </p>
             <a href="/about" className="font-sans uppercase text-sm tracking-widest border-b border-forest text-forest pb-1 hover:opacity-50 transition-opacity">
@@ -136,7 +136,7 @@ export default function Home() {
             whileInView={{ opacity: 1, scale: 1 }}
             transition={{ duration: 1.5 }}
             viewport={{ once: true }}
-            className="relative aspect-[4/5] w-full"
+            className="relative aspect-square md:aspect-[4/5] w-full"
           >
             <Image 
               src="/images/philosophy.png"
@@ -165,8 +165,8 @@ export default function Home() {
                    <div className="h-px w-8 bg-gold/50 group-hover:w-16 transition-all duration-500" /> 
                    <span>{pillar.category}</span>
                  </div>
-                 <h3 className="font-display text-3xl mb-4 group-hover:text-gold transition-colors duration-500">{pillar.title}</h3>
-                 <p className="font-serif text-lg text-charcoal/80 leading-relaxed">{pillar.desc}</p>
+                 <h3 className="font-display text-2xl md:text-3xl mb-4 group-hover:text-gold transition-colors duration-500">{pillar.title}</h3>
+                 <p className="font-serif text-base md:text-lg text-charcoal/80 leading-relaxed">{pillar.desc}</p>
                </motion.div>
             ))}
           </motion.div>
@@ -184,7 +184,7 @@ export default function Home() {
             className="text-center mb-20"
           >
             <div className="font-sans text-gold tracking-[0.2em] text-sm uppercase mb-4">Identification</div>
-            <h2 className="font-display text-5xl">Who is this for?</h2>
+            <h2 className="font-display text-4xl md:text-5xl">Who is this for?</h2>
           </motion.div>
           
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
@@ -211,17 +211,17 @@ export default function Home() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ delay: i * 0.2, duration: 1 }}
-                className="group relative h-96 overflow-hidden flex items-start flex-col p-10 border border-parchment/20 bg-parchment/5 hover:border-gold/50 transition-colors duration-500 cursor-pointer"
+                className="group relative h-auto min-h-[24rem] overflow-hidden flex items-start flex-col p-8 md:p-10 border border-parchment/20 bg-parchment/5 hover:border-gold/50 transition-colors duration-500 cursor-pointer"
               >
                 <div className="absolute inset-0 opacity-10 group-hover:opacity-40 transition-opacity duration-700">
                   <Image src={card.image} alt={card.title} fill className="object-cover" />
                 </div>
                 <div className="relative z-10 flex-col flex h-full justify-between">
                   <div>
-                    <h3 className="font-display text-3xl mb-6">{card.title}</h3>
+                    <h3 className="font-display text-2xl md:text-3xl mb-6">{card.title}</h3>
                     <div className="h-px w-12 bg-gold mb-6 group-hover:w-full transition-all duration-700" />
                   </div>
-                  <p className="font-serif text-parchment/80 transform group-hover:-translate-y-4 transition-transform duration-500 leading-relaxed">
+                  <p className="font-serif text-parchment/80 transform group-hover:translate-y-0 lg:group-hover:-translate-y-4 transition-transform duration-500 leading-relaxed text-sm md:text-base">
                     {card.desc}
                   </p>
                 </div>
@@ -240,8 +240,8 @@ export default function Home() {
           variants={staggerContainer}
           className="max-w-5xl mx-auto flex flex-col items-center text-center"
         >
-          <motion.h4 variants={fadeIn} className="font-sans tracking-widest text-forest uppercase mb-16">Client Transformations</motion.h4>
-          <motion.blockquote variants={fadeIn} className="font-serif text-3xl md:text-5xl text-charcoal leading-snug">
+          <motion.h4 variants={fadeIn} className="font-sans tracking-widest text-forest uppercase text-xs md:text-sm mb-12 md:mb-16">Client Transformations</motion.h4>
+          <motion.blockquote variants={fadeIn} className="font-serif text-2xl md:text-4xl lg:text-5xl text-charcoal leading-snug">
             "We don't discount. We don't chase virality. We attract the client who is ready to invest in their own radical transformation."
           </motion.blockquote>
           <motion.div variants={fadeIn} className="w-px h-16 bg-forest/20 my-12" />

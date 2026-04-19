@@ -85,7 +85,7 @@ export default function Services() {
   return (
     <div className="flex flex-col w-full bg-forest text-parchment">
       {/* Hero */}
-      <section className="pt-40 pb-24 px-6 md:px-16 container mx-auto">
+      <section className="pt-32 md:pt-40 pb-16 md:pb-24 px-6 md:px-16 container mx-auto">
         <motion.div 
           initial="hidden"
           animate="visible"
@@ -96,17 +96,17 @@ export default function Services() {
             <div className="w-8 h-px bg-gold"></div>
             Intelligent Nourishment
           </motion.div>
-          <motion.h1 variants={fadeIn} className="font-display font-bold text-5xl md:text-7xl lg:text-8xl leading-tight">
+          <motion.h1 variants={fadeIn} className="font-display font-bold text-4xl sm:text-5xl md:text-7xl lg:text-8xl leading-tight">
             Structuring your <br/>natural form.
           </motion.h1>
-          <motion.p variants={fadeIn} className="font-serif text-xl md:text-2xl mt-8 opacity-80 max-w-2xl leading-relaxed">
+          <motion.p variants={fadeIn} className="font-serif text-lg md:text-2xl mt-8 opacity-80 max-w-2xl leading-relaxed">
             We don't provide diet plans. We build highly curated nutritional allies designed specifically for your unique ancestral makeup and cellular information.
           </motion.p>
         </motion.div>
       </section>
 
       {/* NEW: Expanded Services with Accordions */}
-      <section className="px-6 md:px-16 container mx-auto pb-32">
+      <section className="px-6 md:px-16 container mx-auto pb-16 md:pb-32">
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-16">
           
           {/* Service 1 */}
@@ -115,13 +115,13 @@ export default function Services() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 1 }}
-            className="bg-parchment/5 p-10 md:p-14 border border-parchment/10 relative overflow-hidden group"
+            className="bg-parchment/5 p-8 md:p-14 border border-parchment/10 relative overflow-hidden group"
           >
-            <div className="absolute top-0 right-0 p-10 font-display text-8xl text-parchment/5 select-none pointer-events-none group-hover:text-gold/10 transition-colors duration-1000">01</div>
+            <div className="absolute top-0 right-0 p-6 md:p-10 font-display text-7xl md:text-8xl text-parchment/5 select-none pointer-events-none group-hover:text-gold/10 transition-colors duration-1000">01</div>
             
             <div className="relative z-10">
-              <h3 className="font-display text-4xl mb-6 pr-12">The Singular Ecosystem</h3>
-              <p className="font-serif text-lg opacity-80 mb-12 min-h-[80px]">
+              <h3 className="font-display text-3xl md:text-4xl mb-6 pr-12">The Singular Ecosystem</h3>
+              <p className="font-serif text-base md:text-lg opacity-80 mb-8 md:mb-12 min-h-[80px]">
                 A 3-month comprehensive journey to restore instinct and cellular alignment. High-touch, deeply personalized clinical care.
               </p>
               
@@ -159,13 +159,13 @@ export default function Services() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 1, delay: 0.2 }}
-            className="bg-parchment/5 p-10 md:p-14 border border-parchment/10 relative overflow-hidden group"
+            className="bg-parchment/5 p-8 md:p-14 border border-parchment/10 relative overflow-hidden group"
           >
-            <div className="absolute top-0 right-0 p-10 font-display text-8xl text-parchment/5 select-none pointer-events-none group-hover:text-gold/10 transition-colors duration-1000">02</div>
+            <div className="absolute top-0 right-0 p-6 md:p-10 font-display text-7xl md:text-8xl text-parchment/5 select-none pointer-events-none group-hover:text-gold/10 transition-colors duration-1000">02</div>
             
             <div className="relative z-10">
-              <h3 className="font-display text-4xl mb-6 pr-12">Clinical Precision Deep Dive</h3>
-              <p className="font-serif text-lg opacity-80 mb-12 min-h-[80px]">
+              <h3 className="font-display text-3xl md:text-4xl mb-6 pr-12">Clinical Precision Deep Dive</h3>
+              <p className="font-serif text-base md:text-lg opacity-80 mb-8 md:mb-12 min-h-[80px]">
                 A singular masterclass consultation evaluating your biological markers, ending in a prescriptive intelligent outline.
               </p>
               
@@ -197,7 +197,7 @@ export default function Services() {
       </section>
 
       {/* NEW: High-Value Nutritional FAQ */}
-      <section className="bg-parchment text-charcoal py-32 px-6 lg:px-16 rounded-t-[3rem]">
+      <section className="bg-parchment text-charcoal py-16 md:py-32 px-6 lg:px-16 rounded-t-[2rem] md:rounded-t-[3rem]">
         <div className="container mx-auto max-w-4xl">
           <motion.div 
             initial="hidden"
@@ -209,7 +209,7 @@ export default function Services() {
             <motion.div variants={fadeIn} className="font-sans text-forest tracking-[0.2em] text-sm uppercase mb-4">
               Clinical Insights
             </motion.div>
-            <motion.h2 variants={fadeIn} className="font-display text-5xl md:text-6xl text-forest">
+            <motion.h2 variants={fadeIn} className="font-display text-4xl md:text-6xl text-forest">
               Frequent Inquiries
             </motion.h2>
           </motion.div>

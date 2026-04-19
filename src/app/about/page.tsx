@@ -29,7 +29,7 @@ export default function About() {
   return (
     <div className="flex flex-col w-full pb-24 bg-parchment">
       {/* Hero section specifically for About */}
-      <section className="pt-32 pb-24 px-6 md:px-16 container mx-auto">
+      <section className="pt-24 md:pt-32 pb-16 md:pb-24 px-6 md:px-16 container mx-auto">
         <motion.div 
           initial="hidden"
           animate="visible"
@@ -39,7 +39,7 @@ export default function About() {
           <motion.div variants={fadeIn} className="text-forest font-sans tracking-[0.2em] text-sm uppercase mb-6">
             The Intimate Warmth
           </motion.div>
-          <motion.h1 variants={fadeIn} className="font-display font-bold text-5xl md:text-7xl text-forest leading-tight">
+          <motion.h1 variants={fadeIn} className="font-display font-bold text-4xl sm:text-5xl md:text-7xl text-forest leading-tight">
             Restoring your body's<br/>oldest intelligence.
           </motion.h1>
         </motion.div>
@@ -74,11 +74,11 @@ export default function About() {
             variants={staggerContainer}
             className="md:col-span-6 lg:col-start-7 flex flex-col space-y-10 py-12"
           >
-            <motion.h2 variants={fadeIn} className="font-display text-4xl text-forest leading-tight">
+            <motion.h2 variants={fadeIn} className="font-display text-3xl md:text-4xl text-forest leading-tight">
               Calm Authority Meets Ancient Intelligence
             </motion.h2>
             
-            <motion.p variants={fadeIn} className="font-serif text-2xl leading-relaxed text-charcoal">
+            <motion.p variants={fadeIn} className="font-serif text-xl md:text-2xl leading-relaxed text-charcoal">
               Swasthistaa isn't just about what you consume. It's about how you absorb the world. 
               We speak as one person to another — an intimate, unapologetic premium ally in your transformation.
             </motion.p>
@@ -91,7 +91,7 @@ export default function About() {
       </section>
 
       {/* NEW: Core Tenets Animation */}
-      <section className="mt-32 bg-forest text-parchment py-32">
+      <section className="mt-16 md:mt-32 bg-forest text-parchment py-16 md:py-32">
         <div className="container mx-auto px-6 md:px-16">
           <motion.div 
             initial="hidden"
@@ -120,8 +120,8 @@ export default function About() {
                       className="h-full w-full bg-gold" 
                     />
                   </div>
-                  <h3 className="font-display text-3xl mb-4 text-parchment group-hover:text-gold transition-colors duration-300">{tenet.title}</h3>
-                  <p className="font-serif text-parchment/70 leading-relaxed text-lg">{tenet.text}</p>
+                  <h3 className="font-display text-2xl md:text-3xl mb-4 text-parchment group-hover:text-gold transition-colors duration-300">{tenet.title}</h3>
+                  <p className="font-serif text-parchment/70 leading-relaxed text-base md:text-lg">{tenet.text}</p>
                 </motion.div>
               ))}
             </div>
@@ -130,7 +130,7 @@ export default function About() {
       </section>
 
       {/* NEW: Dynamic Founder's Letter */}
-      <section className="py-32 container mx-auto px-6 md:px-16 flex justify-center">
+      <section className="py-16 md:py-32 container mx-auto px-6 md:px-16 flex justify-center">
         <motion.div 
           initial="hidden"
           whileInView="visible"
@@ -138,8 +138,8 @@ export default function About() {
           variants={staggerContainer}
           className="max-w-3xl relative"
         >
-          <div className="absolute -left-12 -top-12 text-9xl text-forest/5 font-display rotate-12 select-none">"</div>
-          <motion.p variants={fadeIn} className="font-serif text-2xl md:text-4xl text-charcoal leading-snug text-center mb-12 relative z-10">
+          <div className="absolute -left-4 md:-left-12 -top-8 md:-top-12 text-7xl md:text-9xl text-forest/5 font-display rotate-12 select-none">"</div>
+          <motion.p variants={fadeIn} className="font-serif text-xl sm:text-2xl md:text-4xl text-charcoal leading-snug text-center mb-12 relative z-10">
             "I built Swasthistaa because I saw brilliant, driven people slowly deteriorating under the weight of conflicting nutritional dogma. They didn't need another app counting their macros. They needed authoritative grace. They needed to remember how to eat."
           </motion.p>
           <motion.div variants={fadeIn} className="flex flex-col items-center">

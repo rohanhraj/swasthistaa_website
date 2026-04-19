@@ -36,7 +36,7 @@ export default function BlogPost() {
             <span className="w-1 h-1 rounded-full bg-forest"></span>
             <span>April 2026</span>
           </motion.div>
-          <motion.h1 variants={fadeIn} className="font-display font-bold text-4xl md:text-6xl lg:text-7xl leading-tight mb-8">
+          <motion.h1 variants={fadeIn} className="font-display font-bold text-3xl md:text-5xl lg:text-7xl leading-tight mb-6 md:mb-8">
             Understanding Your Unique Ecosystem: Why Calories Fail Us
           </motion.h1>
           <motion.p variants={fadeIn} className="font-serif text-xl text-charcoal/70 leading-relaxed max-w-2xl mx-auto">
@@ -48,8 +48,7 @@ export default function BlogPost() {
       {/* Featured Parallax Image */}
       <section ref={containerRef} className="px-6 md:px-16 container mx-auto mb-20">
         <motion.div 
-          initial={{ opacity: 0, scale: 0.95 }} animate={{ opacity: 1, scale: 1 }} transition={{ duration: 1.5 }}
-          className="relative w-full aspect-[21/9] overflow-hidden"
+          className="relative w-full aspect-square md:aspect-[21/9] overflow-hidden"
         >
           <motion.div style={{ y: yImage }} className="absolute inset-0 w-full h-[120%] -top-[10%]">
             <Image 
@@ -74,7 +73,7 @@ export default function BlogPost() {
             It is an elegant theory for a machine. It assumes that a closed system burns fuel at a predictable rate, regardless of the fuel's origin. But you are not a combustion engine. You are an intricate, highly responsive biological ecosystem. And in an ecosystem, the *quality* of information dictates survivability.
           </p>
 
-          <h2 className="font-display text-4xl text-forest mt-16 mb-8">The Fallacy of the Calorie</h2>
+          <h2 className="font-display text-3xl md:text-4xl text-forest mt-12 md:mt-16 mb-6 md:mb-8">The Fallacy of the Calorie</h2>
           <p>
             Imagine handing a master builder a pile of rotted wood and expecting a sturdy house merely because you provided the "correct weight" of materials. This is exactly what we do when we consume 500 calories of highly processed, seed-oil-laden food and compare it to 500 calories of grass-fed protein and bitter greens.
           </p>
@@ -82,11 +81,11 @@ export default function BlogPost() {
             The physical weight of the energy might be equal, but the *hormonal information* is completely antagonistic. Processed carbohydrates spike insulin, signaling the body's fat cells to open, store, and lock. The biological machinery goes into an artificial winter protocol. On the contrary, nutrient-dense natural foods signal satiety, upregulate metabolic heat, and trigger cellular repair.
           </p>
 
-          <div className="my-16 border-l-2 border-gold pl-8 italic text-2xl text-forest/80 font-display">
+          <div className="my-12 md:my-16 border-l-2 border-gold pl-6 md:pl-8 italic text-xl md:text-2xl text-forest/80 font-display">
             "We do not count molecules. We curate the messages we send to our cells."
           </div>
 
-          <h2 className="font-display text-4xl text-forest mt-16 mb-8">Ayurvedic Wisdom Meets the Microbiome</h2>
+          <h2 className="font-display text-3xl md:text-4xl text-forest mt-12 md:mt-16 mb-6 md:mb-8">Ayurvedic Wisdom Meets the Microbiome</h2>
           <p>
             Modern clinical science is just now catching up to what Ayurveda mapped thousands of years ago. Ayurveda categorizes human physiology into *Doshas*—Vata, Pitta, and Kapha. In Western terms, we might call this metabolic typing, genetic predisposition, and microbiome variation.
           </p>
@@ -94,7 +93,7 @@ export default function BlogPost() {
             We now know that two individuals can eat the exact same meal and extract entirely different amounts of caloric energy from it. Why? Because the gut microbiome—the trillions of bacteria residing in our colon—acts as a secondary digestive organ. Firmicutes bacteria, for instance, are incredibly efficient at extracting extra calories from carbohydrates. If your gut is dysbiotic, you are playing a rigged game against your own biology.
           </p>
 
-          <h2 className="font-display text-4xl text-forest mt-16 mb-8">Restoring the Landscape</h2>
+          <h2 className="font-display text-3xl md:text-4xl text-forest mt-12 md:mt-16 mb-6 md:mb-8">Restoring the Landscape</h2>
           <p>
             To heal metabolism, we must stop restricting and start *rebuilding*. We must introduce foods that heal the intestinal lining, balance the microbiome, and lower systemic inflammation. This involves fermented foods, specific prebiotic fibers, and aligning our consumption with our circadian rhythms.
           </p>

@@ -43,8 +43,8 @@ const fadeIn: Variants = {
 
 export default function Journal() {
   return (
-    <div className="flex flex-col w-full pb-32 bg-parchment text-forest">
-      <section className="pt-40 pb-16 px-6 md:px-16 container mx-auto border-b border-forest/10">
+    <div className="flex flex-col w-full pb-16 md:pb-32 bg-parchment text-forest">
+      <section className="pt-32 md:pt-40 pb-12 md:pb-16 px-6 md:px-16 container mx-auto border-b border-forest/10">
         <motion.div 
           initial="hidden"
           animate="visible"
@@ -54,17 +54,17 @@ export default function Journal() {
             <div className="w-8 h-px bg-forest"></div>
             Insights & Editorials
           </motion.div>
-          <motion.h1 variants={fadeIn} className="font-display font-bold text-5xl md:text-7xl lg:text-9xl leading-tight max-w-4xl tracking-tight">
+          <motion.h1 variants={fadeIn} className="font-display font-bold text-4xl sm:text-5xl md:text-7xl lg:text-9xl leading-tight max-w-4xl tracking-tight">
             The Journal
           </motion.h1>
-          <motion.p variants={fadeIn} className="font-serif text-xl md:text-2xl mt-8 opacity-80 max-w-2xl leading-relaxed">
+          <motion.p variants={fadeIn} className="font-serif text-lg md:text-2xl mt-6 md:mt-8 opacity-80 max-w-2xl leading-relaxed">
             Thought leadership bridging 5,000-year-old Ayurvedic principles with the cutting edge of nutritional biochemistry.
           </motion.p>
         </motion.div>
       </section>
 
-      <section className="px-6 md:px-16 container mx-auto mt-24">
-        <div className="flex flex-col gap-32">
+      <section className="px-6 md:px-16 container mx-auto mt-16 md:mt-24">
+        <div className="flex flex-col gap-20 md:gap-32">
           {articles.map((article, i) => (
             <motion.div 
               key={i}
@@ -97,10 +97,10 @@ export default function Journal() {
                       <span className="w-1 h-1 rounded-full bg-forest/20"></span>
                       <span>{article.date}</span>
                     </div>
-                    <h2 className="font-display text-4xl lg:text-5xl lg:leading-tight mb-8 text-forest group-hover:text-gold transition-colors duration-500">
+                    <h2 className="font-display text-3xl md:text-4xl lg:text-5xl lg:leading-tight mb-6 md:mb-8 text-forest group-hover:text-gold transition-colors duration-500">
                       {article.title}
                     </h2>
-                    <p className="font-serif text-charcoal/70 leading-relaxed text-xl lg:text-2xl mb-12">
+                    <p className="font-serif text-charcoal/70 leading-relaxed text-lg md:text-xl lg:text-2xl mb-8 md:mb-12">
                       {article.excerpt}
                     </p>
                     

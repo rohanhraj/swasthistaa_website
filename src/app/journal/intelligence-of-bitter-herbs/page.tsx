@@ -36,7 +36,7 @@ export default function BlogPost() {
             <span className="w-1 h-1 rounded-full bg-forest"></span>
             <span>March 2026</span>
           </motion.div>
-          <motion.h1 variants={fadeIn} className="font-display font-bold text-4xl md:text-6xl lg:text-7xl leading-tight mb-8">
+          <motion.h1 variants={fadeIn} className="font-display font-bold text-3xl md:text-5xl lg:text-7xl leading-tight mb-6 md:mb-8">
             The Intelligence of Bitter Herbs
           </motion.h1>
           <motion.p variants={fadeIn} className="font-serif text-xl text-charcoal/70 leading-relaxed max-w-2xl mx-auto">
@@ -48,8 +48,7 @@ export default function BlogPost() {
       {/* Featured Parallax Image */}
       <section ref={containerRef} className="px-6 md:px-16 container mx-auto mb-20">
         <motion.div 
-          initial={{ opacity: 0, scale: 0.95 }} animate={{ opacity: 1, scale: 1 }} transition={{ duration: 1.5 }}
-          className="relative w-full aspect-[21/9] overflow-hidden"
+          className="relative w-full aspect-square md:aspect-[21/9] overflow-hidden"
         >
           <motion.div style={{ y: yImage }} className="absolute inset-0 w-full h-[120%] -top-[10%]">
             <Image 
