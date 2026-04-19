@@ -1,0 +1,261 @@
+QUOTATION
+To: Swasthistaa — Nutritional Wellness Business
+From: FoxyTech Solutions
+Date: April 9, 2026
+Valid Until: May 9, 2026
+
+Executive Summary
+This proposal outlines the development of a clean, professional Basic Website for Swasthistaa, a nutritional wellness brand. The website will serve as the brand's digital identity — communicating services, wellness philosophy, and contact information to prospective clients, while being SEO-optimized for organic discovery.
+The platform will be built with a modern, health-forward visual identity, mobile-responsive layout, and a simple admin interface for easy content management.
+
+Project Scope
+1. Website Design & Development
+Core Pages
+	•	Visually calming homepage with hero section (brand tagline, CTA)
+	•	About Us — brand story, nutritionist/founder profile, philosophy
+	•	Services page — list of wellness offerings (diet plans, consultations, programs)
+	•	Blog/Articles section for wellness tips and nutrition content
+	•	Contact page with inquiry form, WhatsApp link, and social media links
+	•	Testimonials section showcasing client success stories
+	•	Optional: Simple FAQ section for common wellness questions
+Design & UX Features
+	•	Clean, health-forward visual design (greens, earthy tones, minimal layout)
+	•	Mobile-responsive design optimized for all screen sizes
+	•	Smooth scrolling, micro-animations, and intuitive navigation
+	•	Fast loading with image optimization (WebP, lazy loading)
+	•	Accessible typography and color contrast
+
+2. SEO Optimization
+On-Page SEO
+	•	Keyword research for nutritional wellness and dietitian services
+	•	Meta titles, descriptions, and Open Graph tags for all pages
+	•	Image alt text, schema markup for local business
+	•	XML sitemap and robots.txt configuration
+	•	Blog content structure for organic traffic
+Local SEO
+	•	Google Business Profile optimization
+	•	Local keyword targeting (e.g., "nutritionist in [city]")
+	•	Directory submission to health & wellness listings
+
+3. Contact & Lead Capture System
+	•	Contact form with email notifications
+	•	WhatsApp enquiry button (floating CTA)
+	•	Booking/inquiry request form for consultation scheduling
+	•	Basic lead capture: name, email, wellness goal, preferred contact
+
+4. Admin Panel & Content Management
+	•	Simple CMS for blog posts, testimonials, and service updates
+	•	Easily update content without technical knowledge
+	•	Media manager for uploading images and documents
+	•	Basic analytics dashboard (Google Analytics integration)
+
+Development Timeline & Phases
+Phase 1: Design & Structure (3–4 Days)
+	•	Brand understanding and wireframe creation
+	•	UI/UX design (homepage + inner pages)
+	•	Client approval on design
+Phase 2: Development (4–5 Days)
+	•	Frontend development (all pages)
+	•	Blog and testimonials section
+	•	Contact and lead forms
+	•	CMS setup
+Phase 3: SEO & Integration (2 Days)
+	•	On-page SEO implementation
+	•	Google Analytics and Search Console setup
+	•	WhatsApp and social media integration
+Phase 4: Testing & Launch (1–2 Days)
+	•	Cross-browser and mobile testing
+	•	Performance optimization
+	•	Final client review and go-live
+Total Project Timeline: 2 Weeks (with 1 month free support included)
+
+Cost Breakdown
+Phase 1: Design & Core Website
+Component
+Details
+Cost (INR)
+UI/UX Design
+Brand-aligned health & wellness theme
+₹4,000
+Homepage Development
+Hero, services overview, testimonials
+₹3,000
+Inner Pages (4–5 pages)
+About, Services, Blog, Contact, FAQ
+₹4,000
+Mobile Responsiveness
+Optimized for all devices
+Included
+Image Optimization
+WebP, lazy loading, fast load
+Included
+
+Phase 2: SEO & Lead Capture
+Component
+Details
+Cost (INR)
+On-Page SEO Setup
+Meta tags, schema, sitemap, robots.txt
+₹2,000
+Google Analytics Setup
+Traffic tracking and reporting
+₹500
+Contact & Lead Forms
+Inquiry forms with email notifications
+₹1,000
+WhatsApp Integration
+Floating CTA, click-to-chat
+₹500
+
+Phase 3: CMS & Admin Panel
+Component
+Details
+Cost (INR)
+Blog CMS
+Post creation, categories, media upload
+₹2,000
+Testimonials Manager
+Add/remove client reviews
+₹500
+Basic Admin Dashboard
+Google Analytics integration
+₹500
+
+Infrastructure & Deployment
+Component
+Details
+Cost (INR)
+Cloud Hosting Setup
+Vercel / Railway deployment, CDN
+Included
+SSL Certificate
+HTTPS security
+Included
+Domain Configuration
+Custom domain DNS setup
+Included
+Deployment & Testing
+Go-live support
+Included
+
+
+Total Investment Summary
+Phase
+Cost (INR)
+Timeline
+Phase 1: Design & Core Website
+₹11,000
+3–4 Days
+Phase 2: SEO & Lead Capture
+₹4,000
+2 Days
+Phase 3: CMS & Admin Panel
+₹3,000
+1–2 Days
+Infrastructure & Deployment
+Included
+Ongoing
+Total Project Cost
+₹18,000
+2 Weeks
+> 💵 **TOTAL PROJECT COST
+₹18,000
+2 Weeks**
+
+
+Payment Terms
+	•	50% upon project initiation — ₹9,000
+	•	50% upon final delivery and approval — ₹9,000
+🔐 Payment Methods: Bank Transfer / UPI / Online Payment
+📋 Invoices: GST invoices will be provided for all payments
+
+Post-Launch Support & Maintenance
+Included: 1 month free support and maintenance post-launch
+Optional Ongoing Plans (after 1 month):
+₹800/month — Priority support, bug fixes, content updates, monthly backups, SEO reporting (Client bears annual hosting charges of ₹5,000 separately if not on AMC)
+OR
+Annual Maintenance Contract (AMC)
+Cost: ₹12,000/year (starting after 1 month)
+Includes:
+	•	Technical support and bug fixes
+	•	Website Hosting Charges (up to 10,000 visitors/month)
+	•	Regular security updates
+	•	Monthly backups and uptime monitoring
+	•	Google Analytics monthly report
+	•	Minor content updates (up to 10 hours/year)
+	•	Performance optimization
+
+🚀 Deliverables Summary
+What Swasthistaa Gets:
+	•	Professional nutritional wellness website (5–6 pages)
+	•	SEO-optimized content structure for organic discovery
+	•	Mobile-responsive, fast-loading design
+	•	Blog/articles section for wellness content publishing
+	•	Inquiry and consultation request forms
+	•	WhatsApp integration for instant client connect
+	•	Google Analytics for traffic monitoring
+	•	Simple CMS for content management without technical help
+	•	1 month free technical support
+	•	Full source code ownership
+	•	Training documentation for CMS usage
+Technical Specifications:
+	•	Modern tech stack (Next.js / React, Tailwind CSS)
+	•	Hosted on Vercel with global CDN
+	•	SSL encryption and security best practices
+	•	99.9% uptime guarantee
+	•	Regular automated backups
+
+Why Choose FoxyTech Solutions
+📚 Technical Expertise
+	•	Experience in wellness, health, and service-based business websites
+	•	Proven expertise in modern frameworks (React, Next.js, Tailwind)
+	•	Specialization in clean, conversion-focused UI/UX design
+	•	AI-augmented development for faster delivery and quality output
+💼 Business Understanding
+	•	Understanding of health and wellness brand communication
+	•	Experience building lead generation websites for service businesses
+	•	Local business SEO expertise for client visibility in target market
+	•	Karnataka-based team for smooth coordination
+🎨 Design Excellence
+	•	Calm, credible design language suited for wellness brands
+	•	Brand-first approach — design aligned to Swasthistaa's identity
+	•	Attention to typography, whitespace, and visual flow
+	•	Mobile-first, accessibility-compliant responsive design
+🔐 Quality Assurance
+	•	Thorough testing across devices and browsers
+	•	Security-first approach (HTTPS, OWASP standards)
+	•	Performance optimization (Google PageSpeed ≥ 90)
+	•	Regular client demos and feedback integration
+
+Terms & Conditions
+	•	Scope limited to features mentioned; additional features quoted separately
+	•	Client to provide branding materials (logo, brand colors, fonts) and all written content
+	•	Profile photos and wellness images to be provided by client
+	•	Major scope changes may affect timeline and cost
+	•	Source code ownership transfers upon final payment
+	•	30-day warranty on bugs and issues post-deployment
+	•	30-day notice required for contract termination
+	•	Quotation valid for 30 days from issue date
+
+Next Steps
+1️⃣ Review Quotation — Go through all details and requirements
+2️⃣ Schedule Meeting — Call to discuss brand vision and website goals
+3️⃣ Share Assets — Provide logo, brand colors, sample images, and content
+4️⃣ Finalize Scope — Confirm all pages and features
+5️⃣ Sign Contract — Execute development agreement
+6️⃣ Project Kickoff — Initial payment, begin Phase 1
+7️⃣ Weekly Check-ins — Regular progress updates and live previews
+
+Contact Information
+FoxyTech Solutions
+Project Lead: Rohan H Raj
+Email: hello@foxytech.in
+Phone: 9141150551
+Location: Karnataka, India
+
+Validity: This quotation is valid for 30 days from the date of issue.
+Prepared by: FoxyTech Solutions
+Date: April 9, 2026
+
+🌿 We look forward to partnering with Swasthistaa to build a beautiful, trustworthy digital presence that helps more people discover the path to nutritional wellness!
+🚀 Let's grow Swasthistaa's wellness community together!
